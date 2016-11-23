@@ -1,2 +1,3 @@
-* Home
-* [Edit](https://github.com/rxnew/qc/wiki/_Sidebar/_edit)
+* [Home](https://github.com/rxnew/qc/wiki)
+* Classes
+  * [qc::Bit](https://github.com/rxnew/qc/wiki/qc::Bit)
